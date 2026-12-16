@@ -246,8 +246,6 @@ categories:
     subcategories:
       - name: Memory
         repos:
-          - url: https://github.com/ai-council-io/ai-council
-            description: "Keeps code-linked project memory across coding agent sessions"
           - url: https://github.com/agentic-box/memora
             description: Persistent shared memories in SQLite
           - url: https://github.com/davidvc/code-knowledge-mcptool
@@ -5324,8 +5322,6 @@ categories:
           - url: https://github.com/AgentX-ai/apollo-io-mcp-server
           - url: https://github.com/leadsets/leadsets-mcp
             description: "Finds, enriches, and verifies B2B people and company contacts"
-          - url: https://github.com/tuan10208-prog/b2b-domain-lead-enricher-mcp
-            description: "B2B domain contacts, DNS, and tech signals"
       - name: Analytics
         repos:
           - url: https://github.com/mackenly/mcp-fathom-analytics
@@ -6463,8 +6459,6 @@ categories:
             description: "Searches public Fiverr gigs and sellers"
           - url: https://github.com/MadGapun/PBP
             description: "Local AI job application assistant for the German-speaking job market"
-          - url: https://github.com/tuan10208-prog/ats-hiring-signals-mcp
-            description: "ATS jobs, salaries, and hiring tech stack signals"
       - name: Tasks & Calendar
         repos:
           - url: https://github.com/abhiz123/todoist-mcp-server
@@ -7641,8 +7635,6 @@ categories:
           - url: https://github.com/sinanefeozler/reddit-summarizer-mcp
           - url: https://github.com/adhikasp/mcp-reddit
             description: "Fetch and analyze Reddit posts and comments"
-          - url: https://github.com/Pocketaigc/seedtopic-mcp
-            description: "Prechecks Reddit rules and verifies logged-out visibility"
       - name: Instagram
         repos:
           - url: https://github.com/trypeggy/instagram_dm_mcp
@@ -8049,6 +8041,8 @@ categories:
             description: "Google, Amazon, YouTube, TikTok and X data as JSON"
   - name: E-Commerce
     repos:
+      - url: https://github.com/ecom-crawl/amzdownloader-mcp
+        description: "Retrieves available Amazon product images, grouped variant images, and listing videos via MCP."
       - url: https://github.com/Azure-Samples/eShopLite
         description: ".NET reference store with semantic search and reasoning"
       - url: https://github.com/TonyWang-hub/mcp-cn-commerce
@@ -8098,8 +8092,6 @@ categories:
         description: "Read-only MCP for ZeroAi AI membership/CDK catalog"
       - url: https://github.com/founden-bot/evlease-mcp
         description: "EV lease, salary sacrifice and EV loan offers in 14 countries"
-      - url: https://github.com/tuan10208-prog/shopify-products-price-drift-mcp
-        description: "Shopify product prices, stock, and drift"
   - name: Legal
     repos:
       - url: https://github.com/onesixbrands/biznamechecker-mcp
